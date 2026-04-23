@@ -22,7 +22,7 @@ public class SessionRepositoryImpl implements SessionRepository {
             session.setId(nextId++);
         }
         sessions.put(session.getId(), session);
-        System.out.println("✅ Session sauvegardée : " + session.getId());
+        System.out.println("Session sauvegardee : " + session.getId());
     }
 
     @Override

@@ -38,7 +38,7 @@ public class StationRepositoryImpl implements StationRepository {
             throw new IllegalArgumentException("Station ID ne peut pas être null");
         }
         stations.put(station.getId(), station);
-        System.out.println("✅ Station sauvegardée : " + station.getId());
+        System.out.println("Station sauvegardee : " + station.getId());
     }
 }
 
